@@ -31,7 +31,7 @@
     },
     {
       "document": "docs/ANDROID_FEATURE_PARITY.md",
-      "reviewedOn": "2026-11-20",
+      "reviewedOn": "2026-12-27",
       "sources": ["docs/ANDROID_CORE_BASELINE.json", "android-app/app/build.gradle"]
     },
     {

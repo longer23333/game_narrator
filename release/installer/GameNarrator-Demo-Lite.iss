@@ -1,6 +1,6 @@
 #define AppName "GameNarrator Demo Lite"
 #ifndef AppVersion
-#define AppVersion "2.2.59"
+#define AppVersion "2.2.60"
 #endif
 
 [Setup]
